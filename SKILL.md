@@ -1,4 +1,4 @@
-# LinkedIn Posts with TradedVC Covers
+# LinkedIn Posts
 
 ## Draft the post
 
@@ -229,7 +229,7 @@
 
 ## Keep it on GitHub
 
-- Mirror this skill to the public repo vbkotecha/linkedin-posts-tradedvc on main, including SKILL.md, skill.yaml and the lessons file.
+- Mirror this skill to the public repo vbkotecha/linkedin-posts on main, including SKILL.md, skill.yaml and the lessons file.
 
 - Push skill updates to GitHub in the nightly sync, using the GitHub connector snapshot push. Record the commit SHA in the adjacent sync file. Do not push local sync metadata.
 
@@ -237,7 +237,7 @@
 
 ## References
 
-- [Lessons Dec 9-25](/home/hatch/workspace/custom-skills/linkedin-posts-tradedvc/references/lessons-dec09.md) for the dated history behind these rules, including the Dec 15-16 screenshot employer mistake, in-flight edits, banner loop, Dec 22 image gate, Dec 24 Collison quote/photo pairing, Dec 24 flat-summary draft rejection, Dec 25 silent daily audience journaling, and Dec 25 simplified template, cover variance and API-first posting. Open it with `muse.read` when a rule's origin or a past correction needs checking, or when adding a new lesson.
+- [Lessons Dec 9-25](/home/hatch/workspace/custom-skills/linkedin-posts/references/lessons-dec09.md) for the dated history behind these rules, including the Dec 15-16 screenshot employer mistake, in-flight edits, banner loop, Dec 22 image gate, Dec 24 Collison quote/photo pairing, Dec 24 flat-summary draft rejection, Dec 25 silent daily audience journaling, and Dec 25 simplified template, cover variance and API-first posting. Open it with `muse.read` when a rule's origin or a past correction needs checking, or when adding a new lesson.
 
 ## Available connectors
 

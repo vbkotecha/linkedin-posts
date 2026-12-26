@@ -19,7 +19,7 @@
 ## Cover template
 
 - Flat colour backgrounds and abstract dots, diamonds and plus marks read as too AI.
-- TradedVC covers use a full bleed real photo tinted with the brand colour and faded to black at the bottom.
+- Covers use a full bleed real photo tinted with the brand colour and faded to black at the bottom.
 - Inter won the font test over Montserrat ExtraBold and Archivo Black. Headline is Inter 900 at 124px.
 - Real logos only, rendered white. Higgsfield, Microsoft, QuickBooks and Cognition logos are in `files/photos/`. NeoCognition white logo is `neocognition-logo-white.png`, rendered from the official SVG with cairosvg.
 - First four covers rebuilt Dec 9: Higgsfield, Nadella, QuickBooks, Devin. NeoCognition cover added Dec 9 as the fifth, with Yu Su portrait from his Ohio State homepage, accounting desk background, and a chart of the real 86 percent versus 88 percent numbers.
@@ -35,7 +35,7 @@
 
 ## 6 US-company batch, Dec 9
 
-- User approved 6 topics from the last-24h check: Google Gemini agent, Tesla FSD v15, Ramp $60B, Exa $500M at $7B, Valkai $250M life sciences, Formal $35M. Drafts + covers in `linkedin-drafts-dec09-us6.md` / `covers-tradedvc/` (google-gemini, tesla-fsd, ramp, exa, valkai, formal). Approved to post throughout Dec 9, spaced out, Google first.
+- User approved 6 topics from the last-24h check: Google Gemini agent, Tesla FSD v15, Ramp $60B, Exa $500M at $7B, Valkai $250M life sciences, Formal $35M. Drafts + covers in `linkedin-drafts-dec09-us6.md` / `covers/` (google-gemini, tesla-fsd, ramp, exa, valkai, formal). Approved to post throughout Dec 9, spaced out, Google first.
 - Cover fixes learned building these six: matplotlib bar charts are unreadable at inset size — use big-number cards (big lime figure + short white label) instead. A dark founder portrait on a dark background becomes a black rectangle after rembg — swap to a light-background portrait (Elon Musk portrait swapped for this reason). Check the background photo for a wrong-brand wall logo before using it (Cognition office photo had a huge Cognition logo, wrong for Exa/Formal). Inset sub-lines can be partly hidden behind the lime-ring circle — keep the main figure readable and accept minor sub-line clipping, or move the inset.
 - Accuracy flags on this batch: Google 4x accuracy / 75% fewer tokens are Google claims only; Exa agent searches ~10x/year is company-reported; Tesla Robotaxi >11M miles is an estimated counter, not a filing; Ramp $60B is annualized payment volume, not revenue/valuation; Valkai is life sciences only — ignore the conflicting crypto/tokenized version seen in one browser capture; Exa cover uses the older hourglass mark, Exa launched a new blue pyramid logo Dec 1 2026 — flag it if the user wants the new mark.
 
