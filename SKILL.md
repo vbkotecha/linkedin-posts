@@ -56,6 +56,7 @@
 
 - Use BREAKING only for genuinely shocking hard news. Ruben used it twice in his last 15 own posts, both times for Nvidia surprises. Rare means about 1 in 7 posts. User reiterated Dec 10: use BREAKING sparingly, only like the Cloudflare lava lamps post and the TRACE Act post — genuinely shocking hard news. When the user directs a marker per post, follow that direction; otherwise default to no marker.
 
+- Use BIG MOVE for a strategic pivot or major strategic shift (user chose it Dec 26, 2026 for Jensen Huang saying Nvidia will be a frontier AI model company, following Guillermo Flor's style).
 - Use JUST IN for a fresh drop or a just published resource. Ruben used it once for a sheet of 161 startups raising right now. Use the siren emoji only occasionally, for a big reveal or number.
 
 - Default to no marker at all. Most of Ruben's posts open plain with a quote, a stat, a list or a plain statement. The fact itself is the hook. Never put BREAKING or JUST IN on a post that is not that kind of news.
@@ -96,19 +97,11 @@
 
 - Build the cover with the build cover script at the path in the goal workspace, never with the image generator and never as a webpage screenshot.
 
-- Use a full bleed real photo as the background, tinted with the brand colour at 0.32 and brightened to 0.85, with a black fade from 58 percent down for the headline.
+- Normal-photo template (user approved Dec 26, 2026, "much better"): untouched full-bleed real photo, no cutout compositing, no brand tint, no lime, no subhead. White company logo top-left. Black gradient rising from the bottom. Headline bottom-left in condensed uppercase white (Archivo Black horizontally condensed to 0.72), three lines max. Crop tight on the face/subject so it fills the frame, and use a "NAME: claim" headline when a person is the story (user liked Guillermo Flor's professional style Dec 26, 2026). For less-known people, leave the headline text off the image entirely and use the plain photo (user Dec 26, 2026, Neel Nanda: "Leave out the text for less known people"); reserve text covers for widely recognizable faces like Jensen Huang. This replaced the cutout/tint/lime template because it looked AI-generated; the reference look is a normal editorial photo with a bold headline.
 
 - Never use a flat solid colour background and never add abstract decoration such as dots, diamonds or plus marks.
 
-- Put a real company logo lockup in white, top left or top right, varying side per post.
-
 - Render an official SVG logo with cairosvg in the rembg Python environment and recolour dark fills to white before you use it.
-
-- Remove the founder portrait background with rembg u2netp, place the huge cutout centered and front-facing (see the variance rule below; the old off-centre placement was corrected Dec 25).
-
-- No rectangular inset and no lime-ring circle. User removed both from the template Dec 26: simplify — full-bleed background, founder cutout, logo, headline, subhead only.
-
-- Set the headline in Inter weight 900 at 124px with tracking minus 3 and line height 0.98, with the company name and the key figure in lime, and the subhead in Inter weight 600 at 40px.
 
 - Check every cover headline as a sensible plain sentence, not just for layout. Read it aloud before building. On Dec 11 "OpenAI and Anthropic move encryption to 2027" compressed a migration deadline into nonsense and the user rejected it; the fix was "OpenAI and Anthropic give encryption a 2027 deadline". A deadline, date or figure must attach to the thing it actually modifies.
 
@@ -128,7 +121,7 @@
 
 - User Dec 25, 2026: use the current API access for whatever the API allows; for everything else use his signed-in browser login. He requested Community Management API access for the YappaCall app Dec 25; if approved, regenerate the token with the new scopes and retest stats/comments reads.
 
-- Post through the official LinkedIn API first: `python3 ~/workspace/custom-connectors/custom.linkedin-yappacall-token/bin/linkedin_post.py post <image_or_-> <text_file>`. Token from the user's YappaCall LinkedIn app, generated Dec 25, 2026, valid about 60 days. See `~/workspace/custom-connectors/custom.linkedin-yappacall-token/CONNECTOR.md`. Verified live Dec 25 with the neocloud post. API commentary tags companies with `@[Exact Name](urn:li:organization:ID)` inline at first mention. Verify each organization ID before posting, never plain names, escape other reserved characters like `~`, and verify mentions render clickable live before sending the link. Dec 25 a plain-name API post was deleted by the user for missing tags, then an unescaped `~` made mentions render raw. The helper now auto-escapes reserved characters outside mention syntax. Verified organization IDs: NVIDIA 3608, CoreWeave 36121341, Anthropic 74126343. Add each newly verified ID here.
+- Post through the official LinkedIn API first: `python3 ~/workspace/custom-connectors/custom.linkedin-yappacall-token/bin/linkedin_post.py post <image_or_-> <text_file>`. Token from the user's YappaCall LinkedIn app, generated Dec 25, 2026, valid about 60 days. See `~/workspace/custom-connectors/custom.linkedin-yappacall-token/CONNECTOR.md`. Verified live Dec 25 with the neocloud post. API commentary tags companies with `@[Exact Name](urn:li:organization:ID)` inline at first mention. Verify each organization ID before posting, never plain names, escape other reserved characters like `~`, and verify mentions render clickable live before sending the link. Dec 25 a plain-name API post was deleted by the user for missing tags, then an unescaped `~` made mentions render raw. The helper now auto-escapes reserved characters outside mention syntax. Verified organization IDs: NVIDIA 3608, CoreWeave 36121341, Anthropic 74126343, OpenAI 11130470, Google DeepMind 1594050. xAI 96151950 rendered plain Dec 26, do not use until reverified. Add each newly verified ID here.
 
 - Type the approved text paragraph by paragraph, pressing Enter twice at each paragraph break and after EVERY numbered or bulleted list item, because pasting collapses blank lines. Watch chunk joins, which can add an extra newline or drop spaces. Verify on the live post that every gap is exactly one blank line and spacing is single throughout.
 
@@ -263,3 +256,15 @@
 ## Alternatives for better results
 
 - When no approved cover is ready, use a plain real photo, clean chart or link that serves the reader, or hold the post. Text-only only when the format is intentionally opinion or framework.
+
+## The formula (validated Dec 26, 2026)
+
+User confirmed Dec 26, 2026: "Whatever we posted in the last few hours is actually blowing up right now so it's clearly working" / "That's the formula so far."
+
+What breaks out, in order:
+1. Arguable data compilations with a Sankey/flow visual. AI lab schools Sankey: 13,134 impressions, 47 reactions, 13 saves, 70% out-of-network in under a day. Data people can argue about in comments, redrawn from source data with attribution, never copied.
+2. A person quitting or speaking out on principle, plain photo, BREAKING when the user directs it. Neel Nanda resigning from Google DeepMind: 4,235 impressions, 88% out-of-network.
+3. Recognizable face + strategic pivot, normal-photo cover with "NAME: claim" headline, BIG MOVE marker. Jensen Huang Nvidia frontier models cover.
+What stays flat: insider finance mechanics with no face and no arguable data (neocloud 15% borrowing: 284 impressions, 0 engagement).
+
+Every post: one clear claim, numbered save list with blank lines between items, company tags inline at first mention, topic-specific question CTA at the end. Reader-first image decision stated with the draft, exact image shown, wait for go.
