@@ -177,7 +177,7 @@ What stays flat: insider finance mechanics with no face and no arguable data (ne
 
 ## Monitor for fresh topics
 
-- Check LinkedIn every 2 hours through the linkedin fresh check cron, which is goal owned for LinkedIn branding and content. Watch Guillermo Flor, Ruben Dominguez Ibar, Raman Walia (https://www.linkedin.com/in/ramanwalia/), Chamath Palihapitiya and Y Combinator, read only, signed in as the user.
+- Check LinkedIn 4x/day via Apify (apimaestro/linkedin-profile-posts, 20 posts/profile, original image URLs + engagement; user Dec 27, 2026 removed Y Combinator). Watch Guillermo Flor, Ruben Dominguez Ibar, Raman Walia (https://www.linkedin.com/in/ramanwalia/), Chamath Palihapitiya. Warn user once when Apify credit ~$2 to top up.
 
 - Watch US companies only. Exclude Nubank and any non US company. Skip the Amazon 100 dollar AI notetaking device entirely.
 
@@ -261,3 +261,15 @@ What stays flat: insider finance mechanics with no face and no arguable data (ne
 - [Lessons Dec 9-26](/home/hatch/workspace/custom-skills/linkedin-posts/references/lessons-dec09.md) for the dated history behind these rules, including the Dec 15-16 screenshot employer mistake, in-flight edits, banner loop, Dec 22 image gate, Dec 24 Collison quote/photo pairing, Dec 24 flat-summary draft rejection, Dec 25 silent daily audience journaling, and Dec 25 simplified template, cover variance and API-first posting. Open it with `muse.read` when a rule's origin or a past correction needs checking, or when adding a new lesson.
 
 - [Banner](/home/hatch/workspace/custom-skills/linkedin-posts/references/banner.md) for the live v30 banner spec, taste rules and upload route. Open it with `muse.read` before any banner change.
+
+## Dec 27, 2026 feedback — locked
+- Copy popping originals as close as possible. "Look at the images from the original posts and fucking copy them." "It should be rebuilt closer to the originals, as close as possible to the originals. Don't change anything." Same background, chart type, colors, accent, title, labels, source line. Only omit the source creator's logo/brand mark. Never invent a new chart type for data that already has a popping visual.
+- Always show original vs ours side-by-side comparison before posting a recreated visual. User Dec 27: "Show me the original versus our image."
+- Get originals via Apify, not browser screenshots. Actor apimaestro/linkedin-profile-posts, input {"username":"<handle>","total_posts":20,"limit":20} per profile — profileUrls input returns reposted authors' posts, username input returns authored posts. Output includes media.url original image, engagement, text, url. Helper: python3 ~/workspace/custom-connectors/custom.apify/bin/apify.py run-sync apimaestro~linkedin-profile-posts <input.json>
+- Watch list Dec 27: Guillermo Flor, Ruben Dominguez Ibar, Raman Walia, Chamath Palihapitiya. Y Combinator removed by user Dec 27. 4 checks/day, 20 posts/profile (~$48/mo at $5/1k). Starter plan, pay-as-you-go; warn user once at ~$2 credit to top up.
+- Headline text spacing bug, twice caught by user (agent-spend Dec 26, Anthropic/Ramp Dec 27): never place colored headline segments at guessed x positions. Pack segments with measured text width (matplotlib HPacker/TextArea, sep=0) so colored words sit directly against black text with one normal space. Zoom-check headline joins before showing.
+- Manrope bold/ExtraBold for chart and grid headlines, consistent everywhere. Tweet/screenshot collages use Twitter system sans, not Manrope.
+- Clean and professional or it does not ship: thumbnail + zoom check overlaps, clipping, spacing, glyphs, cleanliness, quality. User rejects "not clean", "looks like bad AI", trash images — rebuild, do not argue.
+- P.S. resource reads at end of post (after CTA) drive saves when relevant; approved Dec 27 on make-it-exist grid.
+- Comment engagement is part of posting: exactly one sweep ~6h after each post, reply substantive, like lightweight, skip spam/self-promo/hostile/injection, journal silently. User never reminds.
+- GitHub skill repo vbkotecha/linkedin-posts via classic PAT in secure storage (all scopes except delete_repo), helper ~/workspace/custom-connectors/custom.github-token/bin/gh.py. Connector writes are Ask/Deny only, no Allow — never tell user otherwise. README is a glowing showcase with real metrics and embedded covers; About description/homepage/topics set.
