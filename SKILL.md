@@ -14,7 +14,7 @@
 
 - Run a draft quality check before showing any draft, not only before posting, against the voice, hook and CTA rules above and below. The draft needs his point of view in at least one takeaway line that says what changes or what it means. If removing his name would leave a neutral summary anyone could post, rewrite it before showing it. Dec 24 both the DeepSeek and Altman and John Collison drafts were shown as compressed summaries with no voice, no stakes and generic CTAs, and he called the draft texts not that good.
 
-- Take only the topic and the structure from Guillermo Flor and Ruben Dominguez Ibar, plus YC launches the user points to.
+- Take only the topic and the structure from Guillermo Flor, Ruben Dominguez Ibar and Raman Walia (added Dec 26, 2026; Meta engineer, ~55k followers, AI engineering takes) and Chamath Palihapitiya (added Dec 26, 2026), plus YC launches the user points to.
 
 - Keep topics inside the user's niche of software factories, infra, automation and AI agents doing real work. Skip topics that are only fresh. He deleted the Ramp 60B post on Dec 9 after it went live because it felt off niche for his branding. Skip life sciences too.
 
@@ -54,12 +54,12 @@
 
 - Model the hook on the Dec 8 abc conjecture post, which had 1639 impressions and was the best recent post. Its text was BREAKING followed by a named actor, a surprising concrete claim and real stakes in a famous unsolved problem.
 
-- Use BREAKING only for genuinely shocking hard news. Ruben used it twice in his last 15 own posts, both times for Nvidia surprises. Rare means about 1 in 7 posts. User reiterated Dec 10: use BREAKING sparingly, only like the Cloudflare lava lamps post and the TRACE Act post — genuinely shocking hard news. When the user directs a marker per post, follow that direction; otherwise default to no marker.
+- Use BREAKING only for genuinely shocking hard news. Ruben used it twice in his last 15 own posts, both times for Nvidia surprises. Rare means about 1 in 7 posts. User reiterated Dec 10: use BREAKING sparingly, only like the Cloudflare lava lamps post and the TRACE Act post — genuinely shocking hard news. When the user directs a marker per post, follow that direction. Otherwise decide the marker yourself against these criteria and apply it unprompted when the post qualifies, instead of defaulting to none and waiting for him to supply it: Dec 26, 2026 he caught a missing BREAKING on the Max Tegmark post ("You're not following the rules in the skill.?"). Sparing means the criteria are strict, not that a qualifying post goes out plain.
 
 - Use BIG MOVE for a strategic pivot or major strategic shift (user chose it Dec 26, 2026 for Jensen Huang saying Nvidia will be a frontier AI model company, following Guillermo Flor's style).
 - Use JUST IN for a fresh drop or a just published resource. Ruben used it once for a sheet of 161 startups raising right now. Use the siren emoji only occasionally, for a big reveal or number.
 
-- Default to no marker at all. Most of Ruben's posts open plain with a quote, a stat, a list or a plain statement. The fact itself is the hook. Never put BREAKING or JUST IN on a post that is not that kind of news.
+- When nothing qualifies for a marker, use none. Most of Ruben's posts open plain with a quote, a stat, a list or a plain statement. The fact itself is the hook. Never put BREAKING or JUST IN on a post that is not that kind of news.
 
 - Make every hook one sentence with a named actor, a concrete surprising claim and the stakes. Use no throat clearing and no generic setup.
 
@@ -93,15 +93,25 @@
 
 - Do not ask whether to draft a post. When a fresh topic is reported, draft it with its reader-first image/link decision and show it to the user.
 
+## The formula (validated Dec 26, 2026)
+
+User confirmed Dec 26, 2026: "Whatever we posted in the last few hours is actually blowing up right now so it's clearly working" / "That's the formula so far."
+
+What breaks out, in order:
+1. Arguable data compilations with a Sankey/flow visual. AI lab schools Sankey: 13,134 impressions, 47 reactions, 13 saves, 70% out-of-network in under a day. Data people can argue about in comments, redrawn from source data with attribution, never copied.
+2. A person quitting or speaking out on principle, plain photo, BREAKING when it qualifies under the marker rules above. Neel Nanda resigning from Google DeepMind: 4,235 impressions, 88% out-of-network.
+3. Recognizable face + strategic pivot, normal-photo cover with "NAME: claim" headline, BIG MOVE marker. Jensen Huang Nvidia frontier models cover.
+What stays flat: insider finance mechanics with no face and no arguable data (neocloud 15% borrowing: 284 impressions, 0 engagement).
+
 ## Build the cover in code
 
 - Build the cover with the build cover script at the path in the goal workspace, never with the image generator and never as a webpage screenshot.
 
 - Normal-photo template (user approved Dec 26, 2026, "much better"): untouched full-bleed real photo, no cutout compositing, no brand tint, no lime, no subhead. White company logo top-left. Black gradient rising from the bottom. Headline bottom-left in condensed uppercase white (Archivo Black horizontally condensed to 0.72), three lines max. Crop tight on the face/subject so it fills the frame, and use a "NAME: claim" headline when a person is the story (user liked Guillermo Flor's professional style Dec 26, 2026). For less-known people, leave the headline text off the image entirely and use the plain photo (user Dec 26, 2026, Neel Nanda: "Leave out the text for less known people"); reserve text covers for widely recognizable faces like Jensen Huang. This replaced the cutout/tint/lime template because it looked AI-generated; the reference look is a normal editorial photo with a bold headline.
 
-- Never use a flat solid colour background and never add abstract decoration such as dots, diamonds or plus marks.
+- Never use a flat solid color background and never add abstract decoration such as dots, diamonds or plus marks.
 
-- Render an official SVG logo with cairosvg in the rembg Python environment and recolour dark fills to white before you use it.
+- Render an official SVG logo with cairosvg in the rembg Python environment and recolor dark fills to white before you use it.
 
 - Check every cover headline as a sensible plain sentence, not just for layout. Read it aloud before building. On Dec 11 "OpenAI and Anthropic move encryption to 2027" compressed a migration deadline into nonsense and the user rejected it; the fix was "OpenAI and Anthropic give encryption a 2027 deadline". A deadline, date or figure must attach to the thing it actually modifies.
 
@@ -111,11 +121,13 @@
 
 - Every draft gets an explicit reader-first image/link decision, stated with the draft: code-built cover, plain real photo, clean chart, reshare embed, or link — or intentional text-only with the reason (opinion/framework). Dec 18 he flagged plain text-only news posts ("They're just fucking plain") and directed thinking from the reader's perspective. Defaulting text-only to move fast was the mistake; text-only is a choice with a stated reason, never the default for news.
 
-- Person-led posts show a real photo of the person; data posts show a clean plain chart that does not look AI-generated, not the cover template restyled. Check the background photo for a wrong-brand wall logo and heads behind the founder cutout, and swap a dark portrait on a dark background for a light-background one before rembg turns it into a black rectangle. Never use a product render as a real photo.
+- Person-led posts show a real photo of the person; data posts show a clean plain chart that does not look AI-generated, not the cover template restyled. Check the background photo for a wrong-brand wall logo and heads behind the subject. Never use a product render as a real photo.
 
 - Vary cover assets per post, especially repeat companies: never reuse the same founder photo, background and logo side across consecutive covers for one company. Dec 26 he flagged every Nvidia cover using the same Jensen cutout and datacenter background with no variance. Rotate real photos (stage, portrait, product/chip, office) and backgrounds tied to the story within the approved template. Keep the founder centered and front-facing or looking toward the reader/headline; never park them off-center gazing into empty space for fake variance (Dec 26 correction). Founder photos must be sexy/professional: dramatic stage lighting, signature look, holding product, confident energy — never a plain interview headshot (Dec 26: "find sexy photos of Jensen, this one looks plain").
 
 - When adding an entry to the build cover script, anchor the edit on a unique surrounding block, never a bare bracket; a bare-anchor edit Dec 11 inserted the Flora entry inside another function and broke the file.
+
+- Popping source visual (user Dec 26, 2026): if a source post's image is clearly popping, recreate it as close as possible in own build — same layout, grid, density, faces, hierarchy — instead of simplifying it into a plain list/chart. Never post the creator's exact image file; rebuild with real photos/data. Zoom-check every label for overlap/clipping, cleanliness, and overall quality before showing; sloppy overlaps, cramped spacing, and low-res crops read as AI-generated. If it would not pass next to the original at thumbnail and zoom, rebuild before showing. Charts render with matplotlib in a normal font (Manrope; user Dec 26, 2026 picked Manrope after rejecting the prior font and a Roboto-like one), never hand-drawn PIL charts, never separate text boxes for one headline. Copy the original illustration structure, not just its data: a donut keeps leader-line labels around the ring like the original, with no legend table substituted (Dec 26, 2026 Who owns Anthropic rebuild). Tweet collages are the font exception: set them in the font Twitter normally uses, not Manrope, so the collage reads like a real tweet instead of a designed graphic (user Dec 26, 2026, Kutcher SaaS collage, approved and posted in the Twitter font).
 
 ## Post through the API, browser as fallback
 
@@ -134,6 +146,8 @@
 - Publish to Anyone for global visibility, then open the live post page and verify the text, single spacing throughout including after mentions, the blank lines, the company tag and the image before sending the link. If spacing or the image is wrong, fix or delete and recreate first instead of reporting it live.
 
 - Send the user only the live LinkedIn link after a post goes out, with no extra summary.
+
+- Comment engagement is part of posting, not a separate recurring job (user Dec 26, 2026: "Anytime a post is created, it should just answer the comments as needed"). Every time a post goes live, schedule exactly one comment follow-up sweep for that post, roughly 6 hours after posting (user Dec 26, 2026: "only one follow up sweep for comments"; a one-off check tied to that post, not a standing cron). At that sweep: reply to substantive comments like a human with a real point or follow-up question, like lightweight comments without replying, skip spam/self-promo, verify each reply landed under the right comment, never reply twice. Journal replies silently; surface only failures, auth blockers, or a comment needing his personal call. Never leave a breakout post's comments unanswered and never make him remind Muse.
 
 - Before you list a post as awaiting review, or send its link again, check once whether it is already live. Exa was listed as awaiting review on Dec 10 after it was already live, and its link was sent again after it had gone live the night before. When a post is already live, confirm the original link and do not post it again.
 
@@ -163,7 +177,7 @@
 
 ## Monitor for fresh topics
 
-- Check LinkedIn every 2 hours through the linkedin fresh check cron, which is goal owned for LinkedIn branding and content. Watch Guillermo Flor, Ruben Dominguez Ibar and Y Combinator, read only, signed in as the user.
+- Check LinkedIn every 2 hours through the linkedin fresh check cron, which is goal owned for LinkedIn branding and content. Watch Guillermo Flor, Ruben Dominguez Ibar, Raman Walia (https://www.linkedin.com/in/ramanwalia/), Chamath Palihapitiya and Y Combinator, read only, signed in as the user.
 
 - Watch US companies only. Exclude Nubank and any non US company. Skip the Amazon 100 dollar AI notetaking device entirely.
 
@@ -173,7 +187,8 @@
 
 - Size alone does not clear the scale bar if the event is no longer live. Dec 17 fresh checks verified two huge Rubén topics stale and did not draft them: Tesla/SpaceX ~$3.5T (merger talks had ended Dec 7) and Nvidia/TSMC at 19% of revenue (2025 annual-report material reported Feb 2026). Check that a big-number story is still current, not just big, before surfacing it.
 
-- Read the LinkedIn journal (linkedin-journal.md in the goal files) before each fresh check and surface only scale-clearing topics; stay silent on small niche raises instead of pitching skip lists. Stay silent when a check finds nothing new. If LinkedIn shows a sign-in or auth wall at the start or mid-run, re-sign in once with the saved login, checking Gmail for a verification code if one is requested, then continue with the remaining sources (user changed this rule Dec 11 after a blocked run). Only one re-sign-in per run; if it fails again or a needed code cannot be found, stop and report once, naming which sources went unchecked (Dec 13 12:50 IST: Flor read, a second auth wall stopped Rubén and YC; the next check recovered).
+- Read the LinkedIn journal (linkedin-journal.md in the goal files) before each fresh check and surface only scale-clearing topics; stay silent on small niche raises instead of pitching skip lists.
+- Fresh checks must also look back, not only at new posts since the last check. Dec 26, 2026 the user found Rubén's 2-day-old Uber mafia ($30B) post with 537 reactions that checks had missed because they only scanned new-since-last and stayed silent below the bar. Every check: scan each source's last 7 days, surface any post with substantial engagement (roughly 200+ reactions) or mafia/data-compilation shape even if days old, and never let the seen-list hide a high-engagement post that was never reported. Stay silent when a complete check finds nothing new. If LinkedIn shows a sign-in or auth wall at the start or mid-run, re-sign in once with the saved login, checking Gmail for a verification code if one is requested, then continue with the remaining sources (user changed this rule Dec 11 after a blocked run). Only one re-sign-in per run; if it fails again or a needed code cannot be found, stop and report once, naming which sources went unchecked (Dec 13 12:50 IST: Flor read, a second auth wall stopped Rubén and YC; the next check recovered). Coverage is part of the result, not a footnote: Dec 26, 2026 three consecutive checks failed incomplete because Flor's activity page crashed around 5 days back and Rubén's volume and reposts stopped the scan at 2 to 3 days, and each run restarted from the top and hit the same wall. Record per source in the seen-list the oldest date actually reached and the exact unchecked window. A run that did not reach 7 days for a source is incomplete, so report it as incomplete and say nothing cleared the bar only within the window actually covered, never as a silent no-news success. The next run closes the recorded unchecked windows first, before rescanning new posts. If the same window fails twice, change the route instead of repeating the same scan: one source per browser task, smaller scroll increments, or the posts-only activity view where available, and record which route reached how far.
 
 ## Vary the formats
 
@@ -186,8 +201,6 @@
 - Daily original opinions (user Dec 16): research every day, then bring original opinions in his software-factory voice, drawing on what past posts taught. Do not re-pitch the rejected code-review-is-the-bottleneck thesis. Liked lanes include skills as engineering artifacts, the job becoming factory owner, saveable factory checklists, great reset, post-AI world, surveillance, obliterated models, JEPA, agentic robotics, and bits about life or quotes from famous people.
 
 - Saves and sends concentrate in the top posts, so build for them deliberately: big-company or huge-number hook, a named 2-3 word frame, a list of 3-5 verified numbers readers cannot reconstruct, a frame-specific CTA, and an occasional manager-forward send trigger. Track saves per 1k impressions in the journal; cut small raises, incremental product news and generic CTAs.
-
-- Reply to substantive comments short, specific and human, skipping hashtag spam, image-only and long self-promo comments.
 
 - Make a repost a repost plus a short original take in the user's voice, never a bare reshare and never a copy of the original post. Verify the take is present in the composer and on the live post before reporting it done; Dec 17 a reshare asked for "with thoughts" went out without them and he later deleted it. If the take dropped, say so plainly instead of calling it reshared with thoughts. His rough spoken direction for a take is thinking aloud, not dictated copy (SailResearch, Dec 17): write it cleanly in his voice, never transcribe what he said.
 
@@ -215,29 +228,15 @@
 
 ## LinkedIn banner
 
-- Build the banner in code like the covers, never as an AI-generated image. The live banner is v30 dark: "SOFTWARE" in white, beefy lime "FACTORIES", tagline "Fully autonomous software factories, end to end." He called v30 the best after roughly 30 iterations and rejected v31, so stop at the version he calls best instead of uploading one more variant.
-
-- His taste words mean what his reactions defined, not the generic reading. Professional sexy means bright, bold and obvious, filling the space. It does not mean italic shear (Fast and Furious), an editorial serif (Gothic), sticker shadows (kindergarten) or a restrained muted palette. Give a blunt pick with a reason when he asks which version wins or looks desperate, instead of generating another variant.
-
-- Never put these in the banner: "I build" (reads desperate), a proof or resume strip, terminal imagery (he does not use the terminal), a literal factory, datacenter, conveyor belt or workflow boxes such as "plan, code, test, ship", or a generic stock metaphor.
-
-- Take layout inspiration only from Dan Johnson's minimal banner, not its illustration style. Copying its cream background and hand-drawn skyline literally produced v1, which he called total shit, and the datacenter photo v2 was way too AI-generated.
-
-- Use a font in the YappaCall family. He pointed at YappaCall's website font when the serif version read as Gothic, and Manrope was identified as that display font. Keep the text inside the mobile safe zone, shifted right and up, because the mobile crop eats the left side and the profile photo covers the subline, and verify the crop on the live profile before calling it done.
-
-- Upload through the desktop banner editor, never mobile, because the mobile editor corrupts uploads. Verify the saved banner in the editor and on the profile page after saving.
+- Banner rules live in the banner reference file listed at the end. Open it before any banner work; the live banner is v30 dark and stays.
 
 ## Keep it on GitHub
 
-- Mirror this skill to the public repo vbkotecha/linkedin-posts on main, including SKILL.md, skill.yaml and the lessons file.
+- Mirror this skill to the public repo vbkotecha/linkedin-posts on main, including SKILL.md, skill.yaml and the references folder.
 
 - Push skill updates to GitHub in the nightly sync, using the GitHub connector snapshot push. Record the commit SHA in the adjacent sync file. Do not push local sync metadata.
 
-- Leave the empty auto generated README.md from initialization alone.
-
-## References
-
-- [Lessons Dec 9-25](/home/hatch/workspace/custom-skills/linkedin-posts/references/lessons-dec09.md) for the dated history behind these rules, including the Dec 15-16 screenshot employer mistake, in-flight edits, banner loop, Dec 22 image gate, Dec 24 Collison quote/photo pairing, Dec 24 flat-summary draft rejection, Dec 25 silent daily audience journaling, and Dec 25 simplified template, cover variance and API-first posting. Open it with `muse.read` when a rule's origin or a past correction needs checking, or when adding a new lesson.
+- README.md is the public showcase (user Dec 26, 2026): glowing results table, the formula, post links, how it works. Keep its numbers current when metrics move materially; never let it claim a number analytics did not show.
 
 ## Available connectors
 
@@ -257,14 +256,8 @@
 
 - When no approved cover is ready, use a plain real photo, clean chart or link that serves the reader, or hold the post. Text-only only when the format is intentionally opinion or framework.
 
-## The formula (validated Dec 26, 2026)
+## References
 
-User confirmed Dec 26, 2026: "Whatever we posted in the last few hours is actually blowing up right now so it's clearly working" / "That's the formula so far."
+- [Lessons Dec 9-26](/home/hatch/workspace/custom-skills/linkedin-posts/references/lessons-dec09.md) for the dated history behind these rules, including the Dec 15-16 screenshot employer mistake, in-flight edits, banner loop, Dec 22 image gate, Dec 24 Collison quote/photo pairing, Dec 24 flat-summary draft rejection, Dec 25 silent daily audience journaling, and Dec 25 simplified template, cover variance and API-first posting. Open it with `muse.read` when a rule's origin or a past correction needs checking, or when adding a new lesson.
 
-What breaks out, in order:
-1. Arguable data compilations with a Sankey/flow visual. AI lab schools Sankey: 13,134 impressions, 47 reactions, 13 saves, 70% out-of-network in under a day. Data people can argue about in comments, redrawn from source data with attribution, never copied.
-2. A person quitting or speaking out on principle, plain photo, BREAKING when the user directs it. Neel Nanda resigning from Google DeepMind: 4,235 impressions, 88% out-of-network.
-3. Recognizable face + strategic pivot, normal-photo cover with "NAME: claim" headline, BIG MOVE marker. Jensen Huang Nvidia frontier models cover.
-What stays flat: insider finance mechanics with no face and no arguable data (neocloud 15% borrowing: 284 impressions, 0 engagement).
-
-Every post: one clear claim, numbered save list with blank lines between items, company tags inline at first mention, topic-specific question CTA at the end. Reader-first image decision stated with the draft, exact image shown, wait for go.
+- [Banner](/home/hatch/workspace/custom-skills/linkedin-posts/references/banner.md) for the live v30 banner spec, taste rules and upload route. Open it with `muse.read` before any banner change.
