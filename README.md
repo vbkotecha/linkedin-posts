@@ -40,10 +40,13 @@ What stays flat: insider finance mechanics with no face and no arguable data. Th
 
 ## What the posts look like
 
-- [AI lab schools Sankey](https://www.linkedin.com/feed/update/urn:li:share:7542534735298940928/) — 60,500+ impressions
-- [Who owns Anthropic](https://www.linkedin.com/feed/update/urn:li:share:7542713857849376768/) — donut, leader-line labels
-- [What $20/month buys in AI](https://www.linkedin.com/feed/update/urn:li:share:7542718022671679488/) — bill pictograms
-- [Nvidia frontier models](https://www.linkedin.com/feed/update/urn:li:share:7542543113068859392/) — recognizable face + BIG MOVE
+| [AI lab schools Sankey](https://www.linkedin.com/feed/update/urn:li:share:7542534735298940928/) | [Who owns Anthropic](https://www.linkedin.com/feed/update/urn:li:share:7542713857849376768/) |
+|---|---|
+| ![AI lab schools](assets/ai-lab-schools.png) | ![Who owns Anthropic](assets/who-owns-anthropic.png) |
+
+| [What $20/month buys in AI](https://www.linkedin.com/feed/update/urn:li:share:7542718022671679488/) | [Nvidia frontier models](https://www.linkedin.com/feed/update/urn:li:share:7542543113068859392/) |
+|---|---|
+| ![20 dollar AI plans](assets/20-dollar-ai.png) | ![Nvidia frontier models](assets/nvidia-frontier.png) |
 
 Every cover is built in code. No AI-generated graphics, no webpage screenshots as the main image. Charts render in matplotlib with Manrope, copying a popping original's illustration structure almost exactly in an original build: leader-line donut labels, bill pictograms, Sankey flows. Tweet collages use Twitter's own font so they read like real tweets. Every image is thumbnail- and zoom-checked for overlaps, cleanliness, and quality, shown to the user, and only posted on his explicit go.
 
