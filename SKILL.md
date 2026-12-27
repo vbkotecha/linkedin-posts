@@ -62,6 +62,7 @@
 
 - Use BIG MOVE for a strategic pivot or major strategic shift (user chose it Dec 26, 2026 for Jensen Huang saying Nvidia will be a frontier AI model company, following Guillermo Flor's style).
 
+- A marker attaches to the verified breakthrough, never to a quote. Validate the assertion in the hook itself before drafting: what is the breakthrough, what was measured, what are the tradeoffs, and has anyone credible pushed back? Lead with the measured result in our words; demote a source's hype quote below the evidence or cut it (Dec 27, 2026 LastKV: "BREAKING: 'We've completely solved the KV cache problem'" posted, user deleted it — "breaking just sounds like we're quoting... What is the breakthrough?"; collaborator Hanwen Jiang had publicly called "solved" hype. Rewrite led "KV cache memory just dropped 10x. And quality went up. 36 GiB → 3.75 GiB" with tradeoffs stated plainly; user: "This is way better").
 - Use JUST IN for a fresh drop or a just published resource. Use the siren emoji only occasionally, for a big reveal or number.
 
 - When nothing qualifies for a marker, use none; the fact itself is the hook. Never put BREAKING or JUST IN on a post that is not that kind of news.
