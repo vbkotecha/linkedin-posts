@@ -9,7 +9,7 @@ Every person cover must pass ALL of these before it is shown. The Dario OSS Scan
 3. Centered. Head/face exactly centered horizontally, close head-and-shoulders filling the frame (head top ~7% from top, chin ~72%, shoulders at bottom).
 4. Warm beige studio background, same vibe on every cover. Not white, not really dark, no office clutter. Regenerate the background onto warm beige from the real photo when needed, keeping face, outfit and pose.
 5. Real logo asset only, never typed text, never drawn in code. Logo directly on the photo, harmonious with it, never in a box or pill. Recolor wordmark white/black for contrast, keep brand mark colors. Clear of the person's head — never touching hair/head.
-6. Headline: Manrope SemiBold (600), sentence case, "NAME: claim", two lines max, bottom-left over bottom gradient. Not ExtraBold, not all caps, no subhead.
+6. Headline: Manrope SemiBold (600), sentence case, "NAME: claim", two lines max, bottom-left over bottom gradient. Not ExtraBold, not all caps, no subhead. Split the two lines at a natural phrase break, company + action on line one, the twist on line two, both lines similar length so it reads in one glance (user Dec 29, 2026 Codex headline).
 7. High resolution source. Verify before building; small source stretched to cover size reads blurry and fails.
 8. Look at the finished cover before showing it: centering, smile, logo overlap, background tone, headline weight/spacing, cleanliness at thumbnail and zoom. Fix before showing, not after his catch.
 9. Marker check before posting, every post: fresh drop ~1 week = JUST IN, shocking breakthrough = BREAKING, strategic pivot = BIG MOVE, none only when none apply. Alpha/fresh-check topics qualify the same as user-sent topics.
