@@ -16,8 +16,8 @@ Every person cover must pass ALL of these before it is shown. The Dario OSS Scan
 10. Look at the original image first when a topic comes with one: if it looks good, mimic it as close as possible; only fall back on this standardized template when it does not. Never invent a clean version over a popping original.
 11. Interesting, not basic, never way-too-AI. Interest from the human face + big numbers in text, not dark AI-card styling.
 12. One image at a time when iterating. Show it, wait for go, then post. Space approved posts, verify live, one link each, one comment sweep ~6h after.
-14. Comment sweep follows the LIVE post, never a deleted version (user Dec 28, 2026: "Fix it, make sure this never occurs again" — sweeps for Databricks/scanner/AI-users pointed at deleted first versions). When a post is deleted and reposted for any reason (marker, image, tag), in the same turn: update the sweep cron body to the new live urn or remove the old sweep and schedule exactly one for the repost ~6h after it went live. Before ending any posting turn, list sweep crons and verify every pending sweep targets a live urn, exactly one per live post.
 13. Tag every company inline at first mention, never people, never end-of-post. Verify the org ID before posting; if unverified, verify it (browser mention search) instead of leaving the name plain (user Dec 28, 2026: "Databricks wasn't tagged in the post" — left plain because ID was unverified, had to edit live). Verify the mention renders as a tagged link on the live post before sending the link.
+14. Comment sweep follows the LIVE post, never a deleted version (user Dec 28, 2026: "Fix it, make sure this never occurs again" — sweeps for Databricks/scanner/AI-users pointed at deleted first versions). When a post is deleted and reposted for any reason (marker, image, tag), in the same turn: update the sweep cron body to the new live urn or remove the old sweep and schedule exactly one for the repost ~6h after it went live. Before ending any posting turn, list sweep crons and verify every pending sweep targets a live urn, exactly one per live post.
 
 ## Draft the post
 
@@ -86,7 +86,7 @@ Every person cover must pass ALL of these before it is shown. The Dario OSS Scan
 - Use the siren emoji only occasionally, for a big reveal or number.
 
 - When nothing qualifies for a marker, use none; the fact itself is the hook. Never put BREAKING or JUST IN on a post that is not that kind of news.
-- Pre-post marker check, every post, no exceptions (user Dec 28, 2026: "Why are you forgetting this" after the Anthropic OSS Scanner posted plain and had to be deleted/reposted JUST IN; sixth marker miss). Before posting, answer in the draft: fresh drop within ~1 week = JUST IN, shocking hard news/breakthrough = BREAKING, strategic pivot = BIG MOVE, none only when none apply. Alpha-check and fresh-check topics qualify the same as user-sent topics; a week-old primary-source data drop is JUST IN, not plain.
+- Pre-post marker check, every post, no exceptions (user Dec 28, 2026: "Why are you forgetting this" after the Anthropic OSS Scanner posted plain and had to be deleted/reposted JUST IN; sixth marker miss). Before posting, answer in the draft: fresh drop within ~1 week = JUST IN, shocking hard news/breakthrough = BREAKING, strategic pivot = BIG MOVE, none only when none apply. Alpha-check and fresh-check topics qualify the same as user-sent topics; a week-old primary-source data drop is JUST IN, not plain, a fresh data compilation is JUST IN even though it is a compilation (Dec 28 AI-users post deleted/reposted), and a week-old strategic-pivot story is BIG MOVE, not plain and not BREAKING/JUST IN (Dec 28 Anthropic ladder post deleted/reposted).
 
 - Make every hook one sentence with a named actor, a concrete surprising claim and the stakes. Use no throat clearing and no generic setup.
 
@@ -164,7 +164,7 @@ What stays flat: insider finance mechanics with no face and no arguable data (ne
 
 ## Post through the API, browser as fallback
 
-- Use the current API access for whatever the API allows; for everything else use his signed-in browser login (Dec 25, 2026). Community Management API access was requested Dec 25; if approved, regenerate the token with the new scopes and retest stats/comments reads.
+- Use the current API access for whatever the API allows; for everything else use his signed-in browser login (Dec 25, 2026). Community Management API access was requested Dec 25 and was still "Review in progress" (Development Tier, "Community API" app) when checked read-only in the Developer Portal Dec 28, 2026; the separate "Share on LI + OIDC" app has Share on LinkedIn and Sign In with LinkedIn added. If approved, regenerate the token with the new scopes and retest stats/comments reads.
 
 - Post through the official LinkedIn API first: `python3 ~/workspace/custom-connectors/custom.linkedin-yappacall-token/bin/linkedin_post.py post <image_or_-> <text_file>` (token generated Dec 25, 2026, expires around Feb 23, 2027; regenerate then, see the connector doc in Available connectors). Tag companies inline at first mention with `@[Exact Name](urn:li:organization:ID)`, verify each organization ID before posting, never plain names, escape other reserved characters like `~`, and verify mentions render clickable live before sending the link (Dec 25 plain-name and raw-syntax posts were deleted). Verified organization IDs: NVIDIA 3608, CoreWeave 36121341, Anthropic 74126343, OpenAI 11130470, Google DeepMind 1594050. xAI 96151950 rendered plain Dec 26, do not use until reverified. Add each newly verified ID here.
 
@@ -301,7 +301,7 @@ What stays flat: insider finance mechanics with no face and no arguable data (ne
 
 ## References
 
-- [Lessons Dec 9-27](/home/hatch/workspace/custom-skills/linkedin-posts/references/lessons-dec09.md) for the dated history behind these rules, including the Dec 15-16 screenshot employer mistake, in-flight edits, banner loop, Dec 22 image gate, Dec 24 Collison quote/photo pairing, Dec 24 flat-summary draft rejection, Dec 25 silent daily audience journaling, Dec 25 simplified template, cover variance and API-first posting, and Dec 26-27 normal-photo, Manrope chart and Apify fresh-check lessons. Open it with `muse.read` when a rule's origin or a past correction needs checking, or when adding a new lesson.
+- [Lessons Dec 9-28](/home/hatch/workspace/custom-skills/linkedin-posts/references/lessons-dec09.md) for the dated history behind these rules, including the Dec 15-16 screenshot employer mistake, in-flight edits, banner loop, Dec 22 image gate, Dec 24 Collison quote/photo pairing, Dec 24 flat-summary draft rejection, Dec 25 silent daily audience journaling, Dec 25 simplified template, cover variance and API-first posting, Dec 26-27 normal-photo, Manrope chart and Apify fresh-check lessons, and Dec 28 cover consistency, alpha/compilation lanes, marker/tag and comment-sweep fixes. Open it with `muse.read` when a rule's origin or a past correction needs checking, or when adding a new lesson.
 
 - [Banner](/home/hatch/workspace/custom-skills/linkedin-posts/references/banner.md) for the live v30 banner spec, taste rules and upload route. Open it with `muse.read` before any banner change.
 
