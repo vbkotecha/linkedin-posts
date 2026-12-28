@@ -67,6 +67,7 @@
 - Use the siren emoji only occasionally, for a big reveal or number.
 
 - When nothing qualifies for a marker, use none; the fact itself is the hook. Never put BREAKING or JUST IN on a post that is not that kind of news.
+- Pre-post marker check, every post, no exceptions (user Dec 28, 2026: "Why are you forgetting this" after the Anthropic OSS Scanner posted plain and had to be deleted/reposted JUST IN; sixth marker miss). Before posting, answer in the draft: fresh drop within ~1 week = JUST IN, shocking hard news/breakthrough = BREAKING, strategic pivot = BIG MOVE, none only when none apply. Alpha-check and fresh-check topics qualify the same as user-sent topics; a week-old primary-source data drop is JUST IN, not plain.
 
 - Make every hook one sentence with a named actor, a concrete surprising claim and the stakes. Use no throat clearing and no generic setup.
 
