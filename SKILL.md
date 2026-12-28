@@ -1,5 +1,22 @@
 # LinkedIn Posts
 
+## Cover consistency checklist (Dec 28, 2026 — all feedback from the Ali/Dario session)
+
+Every person cover must pass ALL of these before it is shown. The Dario OSS Scanner cover is the reference; match it every time so covers look like one series.
+
+1. Show a human on every post image. Data posts get the recognizable face of the company behind the data; chart alone only when no recognizable person fits.
+2. Smiling photo. Broad smile showing teeth preferred (Dario, Ali v11+). Never a stern, unprofessional, or low-quality face. Generate from a real smiling reference when no suitable photo exists ("Generate one if need be").
+3. Centered. Head/face exactly centered horizontally, close head-and-shoulders filling the frame like Dario (head top ~7% from top, chin ~72%, shoulders at bottom). Not off-center, not distant, not face-filling.
+4. Warm beige studio background, same vibe on every cover. Not white ("Too white"), not really dark, not office clutter. Regenerate the background onto warm beige from the real photo when needed, keeping same face/outfit/pose.
+5. Real logo asset only, never typed text, never drawn in code. Logo directly on the photo, harmonious with it, never in a box or pill. Recolor wordmark white/black for contrast, keep brand mark colors. Clear of the person's head — never touching hair/head.
+6. Headline: Manrope SemiBold (600), sentence case, "NAME: claim", two lines max, bottom-left over bottom gradient. Not ExtraBold, not all caps, no subhead.
+7. High resolution source. Verify before building; small source stretched to cover size reads blurry and fails.
+8. Look at the finished cover before showing it: centering, smile, logo overlap, background tone, headline weight/spacing, cleanliness at thumbnail and zoom. Fix before showing, not after his catch.
+9. Marker check before posting, every post: fresh drop ~1 week = JUST IN, shocking breakthrough = BREAKING, strategic pivot = BIG MOVE, none only when none apply. Alpha/fresh-check topics qualify the same as user-sent topics.
+10. Look at the original image first when a topic comes with one: if it looks good, mimic it as close as possible; only fall back on this standardized template when it does not. Never invent a clean version over a popping original.
+11. Interesting, not basic, never way-too-AI. Interest from the human face + big numbers in text, not dark AI-card styling.
+12. One image at a time when iterating. Show it, wait for go, then post. Space approved posts, verify live, one link each, one comment sweep ~6h after.
+
 ## Draft the post
 
 - Confirm the topic and subject before drafting. A screenshot or link is a pointer to a topic, not necessarily the subject: the company or product is the subject unless he says otherwise. State the topic back in one line when presenting the draft. When he narrows a sent item ("Just the last part"), draft only that slice.
