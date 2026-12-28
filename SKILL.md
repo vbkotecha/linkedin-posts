@@ -16,6 +16,7 @@ Every person cover must pass ALL of these before it is shown. The Dario OSS Scan
 10. Look at the original image first when a topic comes with one: if it looks good, mimic it as close as possible; only fall back on this standardized template when it does not. Never invent a clean version over a popping original.
 11. Interesting, not basic, never way-too-AI. Interest from the human face + big numbers in text, not dark AI-card styling.
 12. One image at a time when iterating. Show it, wait for go, then post. Space approved posts, verify live, one link each, one comment sweep ~6h after.
+14. Comment sweep follows the LIVE post, never a deleted version (user Dec 28, 2026: "Fix it, make sure this never occurs again" — sweeps for Databricks/scanner/AI-users pointed at deleted first versions). When a post is deleted and reposted for any reason (marker, image, tag), in the same turn: update the sweep cron body to the new live urn or remove the old sweep and schedule exactly one for the repost ~6h after it went live. Before ending any posting turn, list sweep crons and verify every pending sweep targets a live urn, exactly one per live post.
 13. Tag every company inline at first mention, never people, never end-of-post. Verify the org ID before posting; if unverified, verify it (browser mention search) instead of leaving the name plain (user Dec 28, 2026: "Databricks wasn't tagged in the post" — left plain because ID was unverified, had to edit live). Verify the mention renders as a tagged link on the live post before sending the link.
 
 ## Draft the post
