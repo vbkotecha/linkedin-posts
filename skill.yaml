@@ -1,6 +1,6 @@
 name: linkedin_posts
 title: LinkedIn Posts
-description: Draft original LinkedIn posts from watch-list topics (Flor, Ruben, Chamath), build a normal-photo cover or clean Manrope chart in code, post through the API first with the browser as fallback, sweep comments once per post, and learn from each post's performance.
+description: Draft original LinkedIn posts from watch-list topics (Flor, Ruben, Hacker News) and primary-source alpha including cybersecurity, build a person cover or clean Manrope chart in code, post through the API first with the browser as fallback, sweep comments once per post, and learn from each post's performance.
 category: Work and knowledge
 include_in_prompt: true
 skill_improvement:
