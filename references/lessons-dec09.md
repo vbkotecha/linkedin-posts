@@ -84,6 +84,17 @@ Why the rules in `SKILL.md` exist, in the order a post can fail. `SKILL.md` wins
 - **Source graphic conflicts.** If a source graphic's numbers conflict with its own text, do not mimic it; rebuild verified, state differing dates/deal kinds, sum no total (Rubén OpenAI-mafia). When he asks "How'd you miss this one?", check drafts/queue first; the Anthropic/OpenAI draft already existed.
 - **Live mismatch.** If live text/image differs from what was posted (Wyoming, Langlands, later video/signal posts Dec 30, unexplained), flag the exact difference once plainly, do not report it verified, do not assume he edited it or compromise, do not nag or delete/repost without his word; sweeps follow the live urn.
 
+## Dec 31 additions
+
+- **Neutral expression, not emotion.** Covers use a natural neutral/slight-smile expression, never exaggerated/wide-eyed emotion, narrowing the Dec 30 valence rule (T3 Code cover: "I actually don't like emotion in his faces. He just looks like fucking Mr. Bean"; post deleted at his direction and kept deleted, no repost). Valence still applies within natural range; never force it.
+- **Institution as story = logo-only.** When an institution is the story and no person fits, the cover is just its real logo/seal (NSA: "Just nsa logo?"), the exception to human-every-image. Conversely, when a named person is the story, real face close-up next to the company's actual logo/wordmark; logo-only sparse cards read AI-generated.
+- **Plain English, whole draft.** No jargon/algorithm names in headline or draft; translate technical names into what they do, exact names only when they are the news (NSA Ed25519/P-256 headline: "Too technical though"; simplified version "Better").
+- **Marker judgment.** His "Breaking?" is a question, not a directed marker. Follow-up guidance with an unchanged assessment is JUST IN, not BREAKING (NSA post-quantum statement, assessment unchanged since Dec 2; first cancelled over its AI-looking list-card cover, then revived logo-only and simplified).
+- **Celebration posts.** All celebrations simple like Christmas: short greeting, gratitude, one forward-looking line, warm sign-off, one question; interesting scene image, no picture of him, no text on image. No thesis drafts or generated portraits (New Year: casual real photo and generated professional portrait both rejected).
+- **Compilation real photo + logo.** A designed chart with no company logo reads AI-generated; use a real photo of the subject plus the real company logo in frame (SpaceX Starship compilation deleted and reposted with a real launch photo + SpaceX logo).
+- **Queue dedupe across lanes.** Check queue/journal for a near-duplicate topic/numbers from another lane before enqueueing (two near-duplicate NVIDIA same-price compilations queued the same evening).
+- **Org IDs.** Boom Supersonic 7584134 and Federal Aviation Administration 5039 verified and added to SKILL.md.
+
 ## Detail Files
 
 - `~/workspace/custom-skills/linkedin-posts/references/lessons-history-dec09-28.md` — dated incidents, metrics behind scale/cadence/stale calls, dropped/held topics, and superseded templates, cadences and watch lists. Open it with `muse.read` when a rule's origin, a past correction or a dropped topic needs checking, or before adding a new lesson.
