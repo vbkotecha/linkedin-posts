@@ -1,6 +1,6 @@
 # LinkedIn banner
 
-- Build the banner in code like the covers, never as an AI-generated image. The live banner is v30 dark: "SOFTWARE" in white, beefy lime "FACTORIES", tagline "Fully autonomous software factories, end to end." He called v30 the best after roughly 30 iterations and rejected v31, so stop at the version he calls best instead of uploading one more variant.
+- Build the banner in code like the covers, never as an AI-generated image. The live banner is amber v2 (Jan 1, 2027, linkedin-banner-amber-v2.png): amber field, black diagonal wedge under the amber profile photo, giant black "SOFTWARE FACTORIES." type and one production line, no eyebrow/subline/labels. It supersedes dark v30 (best of the Dec 15-16 loop, v31 rejected) and warm-black amber v1, which he rejected Jan 1 as plain/mediocre with too much text that does not pop. Taste: sleek, stylish, sexy and professional, pops and instantly recognizable, minimal text, poster-scale impact ("whoa cool"), editorial not cheap influencer, not an explanatory slide. Stop at the version he calls best instead of uploading one more variant.
 
 - His taste words mean what his reactions defined, not the generic reading. Professional sexy means bright, bold and obvious, filling the space. It does not mean italic shear (Fast and Furious), an editorial serif (Gothic), sticker shadows (kindergarten) or a restrained muted palette. Give a blunt pick with a reason when he asks which version wins or looks desperate, instead of generating another variant.
 
