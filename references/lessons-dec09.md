@@ -74,7 +74,7 @@ Why the rules in `SKILL.md` exist, in the order a post can fail. `SKILL.md` wins
 - When he corrects something, reflect on the mistake in the reply: name what went wrong and why, not just fix it silently. He asked for this explicitly Dec 11.
 - Never announce a fix or rule as applied until the edit is made and verified in the file.
 - Corrections and reflections push to the skill and GitHub once a day at night, silently; surface only a failure that stops the sync. Add each new mistake to the history file with its date and the rule that now prevents it, and fold the rule into `SKILL.md` the same night.
-- Change cover template, headline style or timing only after a comparison shows a clear result, recorded for the next run. Banner rules live in `banner.md`; live banner v30 dark stays.
+- Change cover template, headline style or timing only after a comparison shows a clear result, recorded for the next run. Banner rules live in `banner.md`; live banner is amber v2 (Jan 1, 2027).
 
 ## Dec 30 additions
 
@@ -98,5 +98,15 @@ Why the rules in `SKILL.md` exist, in the order a post can fail. `SKILL.md` wins
 ## Detail Files
 
 - `~/workspace/custom-skills/linkedin-posts/references/lessons-history-dec09-28.md` — dated incidents, metrics behind scale/cadence/stale calls, dropped/held topics, and superseded templates, cadences and watch lists. Open it with `muse.read` when a rule's origin, a past correction or a dropped topic needs checking, or before adding a new lesson.
-- `~/workspace/custom-skills/linkedin-posts/references/banner.md` — live v30 banner spec, taste definitions from the Dec 15-16 banner loop, mobile safe zone and desktop upload route. Open it with `muse.read` before any banner work.
+- `~/workspace/custom-skills/linkedin-posts/references/banner.md` — live amber v2 banner spec, taste definitions from the Dec 15-16 banner loop, mobile safe zone and desktop upload route. Open it with `muse.read` before any banner work.
 - `~/workspace/custom-skills/linkedin-posts/SKILL.md` — current operating rules, cover checklist, verified org IDs, watch list, alpha/compilation lanes and connector routes. Open it with `muse.read` before drafting, building a cover or posting.
+
+## Jan 1, 2027 additions
+
+- **Logo letterform fidelity.** Readable is not enough: reviewers zoom the logo and compare glyph shapes to the real mark; a warped/pointed/stretched letter (pointed OpenAI "O" in a reused bad PNG) is a hard fail. Quarantine warped assets, re-render wordmarks from the official SVG (naked-singularity first version replaced for this).
+- **Synthetic taste gate.** He rejected most of the 9 queued covers as too synthetic/warped and challenged why reviewers missed it. Reviewer must answer "would Vivek call this synthetic/AI-generated/warped?" — yes is FAIL even if readable/factual. Designed data/list/infographic cards, tiny face plus dead panels, warped neural-net/chip graphics fail; real person close-up plus real logo, natural artifact, or plain real photo wins. Historical study same day: less-AI images win, more-AI lose, data charts only when the data shape is the fight, judge posts at 24-48h.
+- **Cover standard v3.** Superseding the black-headline-band montage approved earlier Jan 1: varied full-bleed real photos, no one template repeated across the queue, faces 60-80% of frame neutral/slight smile, headlines at most 9 words, small clean real wordmarks, big-number treatment where data is the fight, no designed slide-cards or synthetic look ("These are so much better"). All 9 queued covers rebuilt to v3, 9/9 both reviewers PASS after FAIL/fix rounds; Dario covers swapped to real editorial photos he preferred; a queued item built in the old black-band style (Grok 34-to-60) must be brought to v3 before posting.
+- **Auto-posting restarted, spacing changed.** Jan 1 he reopened the content factory ("start posting from right now", soft cap 10/day, quality high), superseding the Dec 31 pause; later Jan 1 he directed spacing queued posts throughout the day with no Pacific Time window, roughly 2-3 hours apart, superseding the 7am-7:30pm PT window and ~90-minute gaps. For upcoming drafts he cares about seeing the images and the marker being present, comparatively indifferent to draft text.
+- **Profile branding amber.** Profile photo live as premium amber version (square-on black blazer/white shirt, professional laugh at prior-photo intensity, broad shoulders, balanced head-to-shoulder proportion; oversized head is a defect) and banner amber v2 live (see banner.md); no "new look" post — he said skip. Banner taste: minimal text, poster-scale pop, sleek/stylish/sexy/professional, editorial not cheap influencer.
+- **Org ID.** ASI (Air Space Intelligence) 19012967 verified (asi.com) and added to SKILL.md; FAA/ASI BIG MOVE and Vibe-Attention chip JUST IN posts live Jan 1 — check journal/queue before reposting any Jan 1 topic.
+- **Apify cap.** Monthly usage limit ($19) reached Jan 1 23:07 IST; actor runs blocked until Jan 27, 2027 unless upgraded/raised, so watch-list lanes cannot fetch Flor/Rubén feeds until then.
